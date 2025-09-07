@@ -1,0 +1,4 @@
+frontend/node_modules/
+agentic-venv/
+backend/__pycache__/
+notes.txt
